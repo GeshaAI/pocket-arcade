@@ -1,6 +1,6 @@
 # Карманная аркада / Pocket Arcade
 
-Пять офлайн-игр для Android по мотивам карманной «Электроники». Перехватывай яйца волком, ныряй за сокровищами и бей собственные рекорды.
+**Ностальгия из девяностых.** Пять офлайн-игр для Android по мотивам карманной «Электроники». Перехватывай яйца волком, ныряй за сокровищами и бей собственные рекорды.
 
 **[⬇ Скачать APK v1.1 для Android](https://github.com/GeshaAI/pocket-arcade/releases/download/v1.1/PocketArcade_1.1_FULL.apk)** · [Исходники проекта](https://github.com/GeshaAI/pocket-arcade/releases/download/v1.1/PocketArcade_1.1_Source.zip) · [Страница релиза](https://github.com/GeshaAI/pocket-arcade/releases/tag/v1.1)
 
@@ -22,7 +22,7 @@
 
 ## English
 
-**Pocket Arcade** brings five Elektronika-inspired handheld games to Android: Ocean Secrets, Wolf Catches Eggs, Happy Chef, Space Bridge, and Auto Slalom. Play offline in two difficulty modes, beat your local high scores, and switch between English and Russian. No ads or account required.
+**A dose of ’90s nostalgia.** Pocket Arcade brings five Elektronika-inspired handheld games to Android: Ocean Secrets, Wolf Catches Eggs, Happy Chef, Space Bridge, and Auto Slalom. Play offline in two difficulty modes, beat your local high scores, and switch between English and Russian. No ads or account required.
 
 **[Download the Android APK](https://github.com/GeshaAI/pocket-arcade/releases/download/v1.1/PocketArcade_1.1_FULL.apk)** · [Project source ZIP](https://github.com/GeshaAI/pocket-arcade/releases/download/v1.1/PocketArcade_1.1_Source.zip)
 
