@@ -4,6 +4,8 @@
 
 **[⬇ Скачать APK v1.1 для Android](https://github.com/GeshaAI/pocket-arcade/releases/download/v1.1/PocketArcade_1.1_FULL.apk)** · [Исходники проекта](https://github.com/GeshaAI/pocket-arcade/releases/download/v1.1/PocketArcade_1.1_Source.zip) · [Страница релиза](https://github.com/GeshaAI/pocket-arcade/releases/tag/v1.1)
 
+![Кадры пяти игр Карманной аркады: Тайны океана, Волк ловит яйца, Весёлый повар, Космический мост и Автослалом](docs/screenshots/pocket-arcade-five-games.jpg)
+
 ![Игровой экран «Волк ловит яйца»: волк с корзинкой и четыре лотка](docs/screenshots/wolf.png)
 
 ## Пять игр
